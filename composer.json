@@ -1,0 +1,10 @@
+{
+    "name": "mickyt/nis-redas_20",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Mickyt\\NisRedas20\\": "src/"
+        }
+    },
+    "require": {}
+}

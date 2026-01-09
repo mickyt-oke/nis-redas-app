@@ -1,0 +1,29 @@
+{
+  "name": "NIS REDAS - Nigeria Immigration Service",
+  "short_name": "NIS REDAS",
+  "description": "Nigeria Immigration Service Reporting Dashboard and Archiving System",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#16a34a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/nis-logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/nis-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["government", "productivity", "business"],
+  "lang": "en-NG",
+  "dir": "ltr",
+  "scope": "/",
+  "prefer_related_applications": false
+}
